@@ -1,0 +1,126 @@
+:root {
+    --tdc-blue: #0056b3;
+    --tdc-blue-dark: #003e8a;
+    --tdc-gray: #f7f7f7;
+    --tdc-border: #1a1a1a;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f2f6fc;
+    color: #222;
+    padding: 20px;
+}
+
+/* Container chính bao quanh toàn bộ nội dung */
+.container {
+    border: 1px solid #b5cde0;
+    background-color: #fff;
+    width: 100%;
+    margin: 0 auto;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Header của trang */
+.header {
+    background-color: #0072c6;
+    color: white;
+    padding: 8px 12px;
+    font-weight: bold;
+    font-size: 14px;
+    border-bottom: 3px solid #005999;
+}
+
+.info-bar {
+    padding: 8px 12px;
+    border-bottom: 1px solid #b5cde0;
+    background-color: #eaf3fb;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+th {
+    background: var(--tdc-blue);
+    color: #fff;
+    text-transform: uppercase;
+}
+
+tr:nth-child(even) td {
+    background: var(--tdc-gray);
+}
+
+input[type="time"],
+input[type="checkbox"] {
+    cursor: pointer;
+}
+
+input[type="time"] {
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    padding: 4px;
+    width: 110px;
+    background: #fff;
+}
+
+button {
+    border: 1px solid var(--tdc-blue);
+    background: var(--tdc-blue);
+    color: #fff;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: var(--tdc-blue-dark);
+}
+
+button.edit {
+    background-color: transparent;
+    color: var(--tdc-blue);
+    border: 2px solid var(--tdc-blue);
+    padding: 6px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+button.edit:hover {
+    background-color: var(--tdc-blue);
+    color: white;
+}
+
+button.delete {
+    background: #fff;
+    color: #c0392b;
+    border-color: #c0392b;
+}
+
+button.delete:hover {
+    background: #c0392b;
+    color: #fff;
+}
+
+.btn-row {
+    margin-top: 14px;
+    display: flex;
+}
+
+button.btn {
+    margin-right: 10px;
+    width: fit-content;
+}

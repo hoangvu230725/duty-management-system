@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Test Upload</title>
+</head>
+
+<body>
+    <h1>Test Notification Upload</h1>
+    <form id="testForm">
+        <input type="text" id="title" placeholder="Title" value="Test title"><br><br>
+        <input type="text" id="message" placeholder="Message" value="Test message"><br><br>
+        <select id="type">
+            <option value="khac">Khac</option>
+            <option value="xac_nhan">Xac nhan</option>
+        </select><br><br>
+        <input type="file" id="attachment"><br><br>
+        <button type="submit">Send</button>
+    </form>
+
+    <div id="result"></div>
+
+    <script>
+        document.getElementById('testForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const formData = new FormData();
+            formData.append('title', document.getElementById('title').value);
+            formData.append('message', document.getElementById('message').value);
+            formData.append('type', document.getElementById('type').value);
+
+            const fileInput = document.getElementById('attachment');
+            if (fileInput.files[0]) {
+                formData.append('attachment', fileInput.files[0]);
+            }
+
+            try {
+                const response = await fetch('http://localhost:8000/api/admin/notifications/send-all', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const data = await response.json();
+                document.getElementById('result').innerHTML = '<pre>' + JSON.stringify(data, null, 2) + '</pre>';
+            } catch (error) {
+                document.getElementById('result').innerHTML = '<pre>Error: ' + error.message + '</pre>';
+            }
+        });
+    </script>
+</body>
+
+</html>

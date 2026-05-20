@@ -1,0 +1,210 @@
+/* ========================================
+   SCHEDULE GRID – MINI CARD PREMIUM STYLE
+========================================= */
+
+.schedule-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  padding: 25px;
+  justify-content: center;
+  background: #fafbff;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* Card */
+.schedule-card {
+  width: 260px;
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px #e5e7eb;
+  transition: 0.25s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.schedule-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(76, 132, 255, 0.15);
+  border-color: #4c84ff;
+}
+
+/* Image */
+.schedule-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  background: #e2e8f0;
+  transition: 0.35s ease;
+}
+
+.schedule-card:hover img {
+  transform: scale(1.05);
+}
+
+/* Title */
+.schedule-card h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 14px 16px 10px;
+  line-height: 1.4;
+}
+
+/* Info text */
+.schedule-card p {
+  font-size: 14px;
+  color: #4a5568;
+  margin: 4px 16px;
+  line-height: 1.4;
+}
+
+.schedule-card p b {
+  color: #2d3748;
+}
+
+/* Status color */
+.schedule-card p:nth-last-child(1) {
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.schedule-card p:nth-last-child(1):contains("hoàn thành"),
+.schedule-card p:nth-last-child(1):contains("Đã hoàn thành") {
+  color: #16a34a !important; /* xanh */
+}
+
+.schedule-card p:nth-last-child(1):contains("Đang diễn ra") {
+  color: #2563eb !important; /* xanh dương */
+}
+
+.schedule-card p:nth-last-child(1):contains("Đã hủy") {
+  color: #dc2626 !important; /* đỏ */
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .schedule-card {
+    width: 100%;
+  }
+}
+/* Phần về Grid */
+.schedule-grid {
+  width: 100%;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.schedule-grid-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.schedule-row-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px; /* Khoảng cách giữa các sản phẩm */
+}
+
+.schedule-card-grid {
+  width: 23%; /* Mỗi item chiếm 1/4 chiều rộng của container */
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  margin-bottom: 20px; /* Khoảng cách dưới mỗi item */
+}
+
+.schedule-image-grid img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.schedule-content-grid {
+  padding: 15px;
+}
+
+.schedule-title-grid {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+}
+
+.subject-info-grid,
+.time-info-grid {
+  font-size: 14px;
+  color: #555;
+}
+
+.status-badge-grid {
+  display: inline-block;
+  background-color: #3b82f6;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  margin-top: 10px;
+}
+
+.btn-dat-lich {
+  background-color: #10b981;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.btn-dat-lich:hover {
+  background-color: #059669;
+}
+
+/* Phân trang */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.page-btn {
+  padding: 8px 16px;
+  font-size: 16px;
+  background-color: #f1f5f9;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.page-btn.active {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.page-btn:hover {
+  background-color: #e0e7ff;
+}
+
+/* Các thiết lập chung cho nút phân trang */
+.page-btn {
+  padding: 8px 16px;
+  margin: 0 5px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.page-btn.active {
+  background-color: #0056b3;
+}
+
+.page-btn:hover {
+  background-color: #0056b3;
+}

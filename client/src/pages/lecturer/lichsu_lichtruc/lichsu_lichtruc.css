@@ -1,0 +1,242 @@
+/* Toàn bộ body */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    position: relative;
+    font-size: 13px;
+    background-color: #f2f7fb;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Container chính bao quanh toàn bộ nội dung */
+.container {
+    border: 1px solid #b5cde0;
+    background-color: #fff;
+    width: 100%;
+    margin: 0 auto;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Header của trang */
+.header {
+    background-color: #0072c6;
+    color: white;
+    padding: 8px 12px;
+    font-weight: bold;
+    font-size: 14px;
+    border-bottom: 3px solid #005999;
+}
+
+/* Thanh thông tin giảng viên */
+.info-bar {
+    padding: 8px 12px;
+    border-bottom: 1px solid #b5cde0;
+    background-color: #eaf3fb;
+}
+
+/* Thanh lọc thông tin (năm học, tuần, khoa) */
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    /* Tăng khoảng cách giữa các phần tử */
+    padding: 10px 20px;
+    background: #f7fafd;
+    border-bottom: 1px solid #b5cde0;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+/* Thẻ label trong phần lọc */
+.filters label {
+    font-weight: bold;
+    font-size: 14px;
+    color: #003d80;
+    margin-left: 10px;
+}
+
+/* Các select trong phần lọc */
+.filters select {
+    border: 1px solid #b5cde0;
+    padding: 6px 12px;
+    background-color: #fff;
+    font-size: 13px;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #333;
+    border-radius: 4px;
+    transition: border-color 0.3s ease;
+    cursor: pointer;
+    width: min-content;
+    /* Đặt chiều rộng mặc định cho các select */
+}
+
+/* Khi hover vào select */
+.filters select:hover {
+    border-color: #0072c6;
+}
+
+/* Khi select được focus */
+.filters select:focus {
+    border-color: #0072c6;
+    outline: none;
+}
+
+.filters input {
+    border: 1px solid #b5cde0;
+    padding: 6px 12px;
+    background-color: #fff;
+    font-size: 13px;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #333;
+    border-radius: 4px;
+    transition: border-color 0.3s ease;
+    cursor: pointer;
+    width: min-content;
+    /* Đặt chiều rộng mặc định cho các select */
+}
+
+.filters input:hover {
+    border-color: #0072c6;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-right: 20px;
+    gap: 8px;
+}
+
+.search-bar input {
+    padding: 6px 12px;
+    border: 1px solid #b5cde0;
+    border-radius: 4px;
+    font-size: 13px;
+    width: 300px !important;
+    height: 35px;
+    transition: border-color 0.3s ease;
+}
+
+.search-bar input:hover {
+    border-color: #0072c6;
+}
+
+.search-bar button {
+    padding: 6px 5px;
+    background-color: #0072c6;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+    width: 100px;
+    transition: background-color 0.3s ease;
+}
+
+.search-bar button:hover {
+    background-color: #005ea6;
+}
+
+
+/* Phần hiển thị tuần */
+.week-range {
+    margin-top: 16px;
+    background-color: #eaf3fb;
+    padding: 8px 16px;
+    border: 1px solid #b5cde0;
+    font-size: 14px;
+    font-weight: bold;
+    color: #003d80;
+    border-radius: 4px;
+    display: inline-block;
+    min-width: 200px;
+    /* Đảm bảo không bị đẩy xuống dòng */
+}
+
+
+/* Table chứa lịch trực */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 0;
+}
+
+/* Các th và td trong bảng */
+th,
+td {
+    border: 1px solid #b5cde0;
+    padding: 6px;
+    text-align: center;
+    vertical-align: top;
+}
+
+/* Tiêu đề bảng (th) */
+th {
+    background-color: #0072c6;
+    color: white;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+/* Dòng chẵn trong bảng có màu nền khác */
+tr:nth-child(even) td {
+    background-color: #f5f9fd;
+}
+
+/* Cột phòng */
+.room-col {
+    background-color: #dce8f7;
+    font-weight: bold;
+    text-align: center;
+    color: #003d80;
+    width: 80px;
+}
+
+/* Khung lịch trực */
+.schedule {
+    background-color: #d5e2fa;
+    border: 1px solid #a37edf;
+    padding: 4px;
+    text-align: left;
+    font-size: 12px;
+}
+
+/* Thẻ b trong phần lịch trực */
+.schedule b {
+    color: #003d80;
+}
+
+/* Các liên kết trong phần lịch trực */
+.schedule a {
+    color: #0072c6;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Khi hover lên liên kết trong lịch trực */
+.schedule a:hover {
+    text-decoration: underline;
+}
+
+/* Dòng để thêm lịch trực (phần cuối bảng) */
+.add-row td {
+    background: #f1f8ff;
+    padding: 8px;
+}
+
+/* Nút thêm lịch trực */
+.btn-detail {
+    border: 1px solid #0072c6;
+    background: #0072c6;
+    color: white;
+    font-size: 12px;
+    padding: 4px 8px;
+    cursor: pointer;
+    width: 80px;
+}
+
+/* Khi hover vào nút thêm lịch */
+.btn-detail:hover {
+    background: #005ea6;
+}

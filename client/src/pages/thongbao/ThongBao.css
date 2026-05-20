@@ -1,0 +1,104 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f7fb;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 700px;
+  margin: 50px auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  padding: 30px 40px;
+}
+
+h2 {
+  text-align: center;
+  color: #2b6fb5;
+  margin-bottom: 25px;
+}
+
+.notification {
+  border-left: 6px solid #2b6fb5;
+  background: #f9fcff;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  transition: 0.3s ease;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.notification:hover {
+  background: #eef6ff;
+  transform: translateX(5px);
+}
+
+.icon {
+  font-size: 22px;
+}
+
+.content {
+  flex: 1;
+}
+
+.title {
+  font-weight: 600;
+  color: #2b6fb5;
+  margin-bottom: 4px;
+}
+
+.message {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.time {
+  color: #888;
+  font-size: 12px;
+}
+
+/* Loại thông báo */
+.success { border-left-color: #2ecc71; }
+.error { border-left-color: #e74c3c; }
+.warning { border-left-color: #f39c12; }
+
+.success .icon { color: #2ecc71; }
+.error .icon { color: #e74c3c; }
+.warning .icon { color: #f39c12; }
+.pagination {
+  display: flex;
+  justify-content: center;
+  color: #c08e21  ;
+  align-items: center;
+  margin-top: 1rem;
+  gap: 5px;
+}
+
+.pagination button {
+  padding: 6px 12px;
+  border: 1px solid #080808;
+  background: #1c4397;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.pagination button.active {
+  background-color: #007bff;
+  color: #c08e21;
+  border-color: #007bff;
+}
+
+.pagination button:hover:not(.active) {
+  background-color: #f0f0f0;
+}
+
+.pagination button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}

@@ -1,0 +1,158 @@
+/* Container */
+.tb-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    font-family: "Arial", sans-serif;
+}
+
+.tb-title {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* Button Add */
+.btn-add {
+    background: #4c6baf;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    font-size: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.btn-add:hover {
+    background: #43a047;
+}
+
+/* Table */
+.tb-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tb-table th, .tb-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.tb-table th {
+    background: #f3f3f3;
+}
+
+/* Buttons */
+.btn-edit {
+    background: #4c6baf;
+    color: white;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 4px;
+    margin-right: 8px;
+    cursor: pointer;
+}
+.btn-edit:hover {
+    background: #fb8c00;
+}
+
+.btn-delete {
+    background: #e53935;
+    color: white;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.btn-delete:hover {
+    background: #d32f2f;
+}
+
+/* Modal Background */
+.modal-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: fadeIn 0.2s ease-in-out;
+}
+
+/* Modal Box */
+.modal-box {
+    width: 420px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    animation: scaleIn 0.25s ease;
+}
+
+/* Modal Header */
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-close {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Textarea */
+.modal-input {
+    width: 100%;
+    margin-top: 12px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Modal Footer */
+.modal-footer {
+    margin-top: 15px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.btn-cancel {
+    background: #9e9e9e;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+.btn-cancel:hover {
+    background: #757575;
+}
+
+.btn-save {
+    background: #2196f3;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.btn-save:hover {
+    background: #1e88e5;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+    from { transform: scale(0.85); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}

@@ -1,0 +1,91 @@
+:root{
+  --border: #222;
+  --muted: #555;
+  --bg: #f4f6f9;
+  --card-bg: #ffffff;
+  --shadow: rgba(0, 0, 0, 0.08);
+}
+
+.tb-container{
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg);
+  padding: 20px;
+}
+
+.tb-card{
+  width: 480px;
+  padding: 28px;
+  background: var(--card-bg);
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  box-shadow: 0px 10px 25px var(--shadow);
+  animation: fadeIn 0.4s ease;
+}
+
+.tb-title{
+  text-align: center;
+  margin-bottom: 22px;
+  font-weight: 700;
+  font-size: 20px;
+  color: #333;
+}
+
+.tb-label{
+  margin-top: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.tb-input,
+.tb-select,
+.tb-textarea{
+  width: 100%;
+  border: 1px solid #ccc;
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 6px;
+  font-size: 15px;
+  background: #fafafa;
+  transition: 0.2s;
+}
+
+.tb-input:focus,
+.tb-select:focus,
+.tb-textarea:focus{
+  border-color: #4e73df;
+  background: #fff;
+  box-shadow: 0 0 6px rgba(78,115,223,0.25);
+}
+
+.tb-textarea{
+  min-height: 110px;
+  resize: vertical;
+}
+
+.tb-button{
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none;
+  background: #4e73df;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  width: 100%;
+  transition: 0.2s;
+}
+
+.tb-button:hover{
+  background: #2e59d9;
+}
+
+@keyframes fadeIn{
+  from{ opacity:0; transform: translateY(10px);} 
+  to{ opacity:1; transform: translateY(0);} 
+}

@@ -1,0 +1,106 @@
+.footer {
+  background-color: #183b94;
+  color: #fff;
+  font-family: "Arial", sans-serif;
+  font-size: 14px;
+  position: relative;
+}
+
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 50px;
+}
+
+.footer-left {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 20px;
+}
+
+.footer-logo {
+  height: 80px;
+  margin-right: 20px;
+}
+
+.footer-text {
+  max-width: 800px;
+  line-height: 1.6;
+}
+
+.footer-info {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding-top: 20px;
+}
+
+.footer-col {
+  width: 48%;
+}
+
+.footer-col h3 {
+  color: #fff;
+  border-left: 3px solid #00c0ff;
+  padding-left: 8px;
+  margin-bottom: 10px;
+}
+
+.footer-col h4 {
+  color: #fff;
+  border-left: 3px solid #00c0ff;
+  padding-left: 8px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.footer-col p {
+  margin: 5px 0;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  font-size: 20px;
+}
+
+.social-icons a {
+  color: white;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #00c0ff;
+}
+
+.hotline-list {
+  list-style: none;
+  padding: 0;
+  line-height: 1.8;
+}
+
+.hotline-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-bottom {
+  background: #0070e0;
+  padding: 10px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.footer-stats {
+  color: #fff;
+}
+
+.footer-stats span {
+  margin: 0 5px;
+}

@@ -1,0 +1,45 @@
+.fb-container {
+  padding: 18px;
+  border-radius: 18px !important;
+  background: linear-gradient(145deg, #f9fafb, #eef3ff);
+  box-shadow: 0px 6px 22px rgba(0, 0, 0, 0.1);
+}
+
+/* card info */
+.MuiCard-root {
+  border-radius: 12px !important;
+  border: 1px solid #e5e5e5 !important;
+}
+
+/* spacing text info */
+.MuiCardContent-root p {
+  margin-bottom: 7px;
+  font-size: 15px;
+}
+
+/* radio row */
+.fb-rating-row {
+  display: flex !important;
+  justify-content: space-between !important;
+  width: 100%;
+}
+
+.fb-rating-row .MuiFormControlLabel-label {
+  font-size: 14px;
+}
+
+/* Textarea */
+.MuiOutlinedInput-root textarea {
+  font-size: 14px;
+}
+
+/* button */
+.MuiButton-root {
+  background-color: #1d4ed8 !important;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 10px 0;
+}
+.MuiButton-root:hover {
+  background-color: #1e40af !important;
+}

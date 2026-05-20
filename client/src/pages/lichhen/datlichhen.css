@@ -1,0 +1,60 @@
+.lh-container {
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    font-family: "Arial";
+}
+
+.lh-title {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.lh-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.lh-form label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #555;
+}
+
+.lh-form input,
+.lh-form select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.lh-form input:focus,
+.lh-form select:focus {
+    outline: none;
+    border-color: #2196f3;
+    box-shadow: 0 0 5px rgba(33,150,243,0.5);
+}
+
+.lh-btn {
+    background: #2196f3;
+    color: white;
+    border: none;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.lh-btn:hover {
+    background: #1976d2;
+}

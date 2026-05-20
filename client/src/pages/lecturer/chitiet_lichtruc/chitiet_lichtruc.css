@@ -1,0 +1,131 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f2f6fc;
+    color: #222;
+    padding: 20px;
+}
+
+/* Container chính */
+.container {
+    border: 1px solid #b5cde0;
+    background-color: #fff;
+    width: 100%;
+    margin: 0 auto;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Tiêu đề */
+.header {
+    background-color: #0072c6;
+    color: white;
+    padding: 8px 12px;
+    font-weight: bold;
+    font-size: 14px;
+    border-bottom: 3px solid #005999;
+}
+
+/* Bảng thông tin */
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+
+.info-table td {
+    padding: 6px 4px;
+    vertical-align: top;
+    ;
+    font-size: 14px;
+    border: none;
+}
+
+.info-table td:first-child {
+    width: 120px;
+    color: #0b63b0;
+    font-weight: bold;
+}
+
+.info-table .btn-cancel {
+    width: fit-content;
+}
+
+/* Bảng danh sách */
+.list-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.list-table th,
+.list-table td {
+    border: 1px solid #c6d4f0;
+    padding: 6px 8px;
+    text-align: center;
+}
+
+.list-table th {
+    background: #e8f0fb;
+    color: #0b63b0;
+    font-weight: bold;
+    text-align: center;
+}
+
+.list-table tr:nth-child(even) td {
+    background: #f9fbff;
+}
+
+.list-table th[colspan="6"] {
+    background: #0b63b0;
+    color: #fff;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Nút Hủy */
+.btn-cancel {
+    border: none;
+    padding: 5px 12px;
+    background: #e74c3c;
+    color: #fff;
+    border-radius: 3px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.btn-cancel:hover {
+    background: #c0392b;
+}
+
+/* Liên kết hủy */
+.cancel-link {
+    color: #e74c3c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.cancel-link:hover {
+    text-decoration: underline;
+}
+
+.loading,
+.error,
+.no-schedule {
+    text-align: center;
+    padding: 20px;
+    font-size: 18px;
+}
+
+.loading,
+.no-schedule {
+    color: #007bff;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+}
